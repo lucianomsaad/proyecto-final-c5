@@ -48,6 +48,7 @@ scripts/             descarga de datos y generación de notebooks
 notebooks/           un notebook por grupo de fases (ya ejecutados)
 reports/figures/     gráficas usadas en el reporte y la presentación
 reports/tablas/      tablas de resultados (CSV/JSON)
+reports/Reporte_final_C5.docx   reporte final del proyecto
 ```
 
 ## Decisiones clave

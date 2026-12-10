@@ -5,3 +5,5 @@ data/raw/*.csv
 data/processed/
 models/
 .ruff_cache/
+registro_ejecucion.txt
+resultados.zip

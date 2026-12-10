@@ -18,6 +18,10 @@ Abiertos de la CDMX, licencia CC-BY-4.0. Se usan `inViales_2019_2021.csv` e `inV
 
 ## Cómo reproducir
 
+Todo en un paso (instala, descarga los datos y ejecuta los notebooks): `bash correr_todo.sh`
+
+Paso a paso:
+
 Requiere [uv](https://docs.astral.sh/uv/) y Python 3.13.
 
 ```bash

@@ -27,7 +27,9 @@ def _normaliza(s: pd.Series) -> pd.Series:
 
 def cargar_crudos() -> pd.DataFrame:
     """Lee los CSV originales sin filtrar nada."""
-    partes = [pd.read_csv(RAW / f, dtype=str, keep_default_na=False) for f in ARCHIVOS]
+    # usa el CSV si existe; si no, la copia comprimida (.csv.gz) incluida en el repositorio
+    rutas = [RAW / f if (RAW / f).exists() else RAW / f"{f}.gz" for f in ARCHIVOS]
+    partes = [pd.read_csv(r, dtype=str, keep_default_na=False) for r in rutas]
     return pd.concat(partes, ignore_index=True)
 
 

@@ -15,7 +15,7 @@ if __name__ == "__main__":
     DESTINO.mkdir(parents=True, exist_ok=True)
     for f in ARCHIVOS:
         ruta = DESTINO / f
-        if ruta.exists():
+        if ruta.exists() or (DESTINO / f"{f}.gz").exists():
             print(f"ya existe: {ruta.name}")
             continue
         print(f"descargando {f} ...")

@@ -16,6 +16,7 @@ PROC = RAIZ / "data" / "processed"
 INICIO = pd.Timestamp("2021-01-01")
 CORTE_VALID = pd.Timestamp("2023-01-01")
 CORTE_TEST = pd.Timestamp("2023-07-01")
+FIN_PRIOR = pd.Timestamp("2022-01-01")  # el suavizado usa solo 2021 (entrenamiento del primer pliegue)
 
 CAT = ["tipo_incidente_c4", "incidente_c4", "tipo_entrada", "origen_grupo", "alcaldia_inicio"]
 NUM = [
@@ -30,7 +31,7 @@ FUGAS = ["codigo_cierre", "fecha_cierre", "hora_cierre", "cierre", "alcaldia_cie
 
 def objetivo(df: pd.DataFrame) -> pd.DataFrame:
     """y = 1 si el reporte NO requería una unidad nueva (duplicado, falso o negativo); 0 si fue afirmativo.
-    Se excluyen los informativos (I). F y N se juntan porque el C5 dejó de usar N en 2022."""
+    Se excluyen los informativos (I). F y N se juntan porque el C5 dejó de usar N en 2021."""
     df = df[df["codigo_cierre"].isin(["A", "D", "F", "N"])].copy()
     df["clase"] = df["codigo_cierre"].map({"A": "AFIRMATIVO", "D": "DUPLICADO", "F": "NO_CONFIRMADO", "N": "NO_CONFIRMADO"})
     df["y"] = (df["clase"] != "AFIRMATIVO").astype(int)
@@ -125,7 +126,8 @@ def variables_historial(df: pd.DataFrame, celda_grados: float = 0.0045, prior: f
         largo = {c: acum[c].stack().rename(c) for c in acum}
         h = pd.concat(largo.values(), axis=1).reset_index()
         h.columns = [clave, "periodo", "dup", "nc", "afirm", "tot"]
-        glob = {c: (df["clase"] == v).mean() for c, v in [("dup", "DUPLICADO"), ("nc", "NO_CONFIRMADO"), ("afirm", "AFIRMATIVO")]}
+        base = df.loc[df["creacion"] < FIN_PRIOR, "clase"]  # solo datos de entrenamiento, sin fuga
+        glob = {c: (base == v).mean() for c, v in [("dup", "DUPLICADO"), ("nc", "NO_CONFIRMADO"), ("afirm", "AFIRMATIVO")]}
         for c in ["dup", "nc", "afirm"]:
             h[c] = (h[c] + prior * glob[c]) / (h["tot"] + prior)
         h = h.rename(columns=dict(zip(["dup", "nc", "afirm", "tot"], nombres)))

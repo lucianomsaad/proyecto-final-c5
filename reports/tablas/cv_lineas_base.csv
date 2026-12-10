@@ -1,0 +1,10 @@
+modelo,pliegue,PR-AUC,ROC-AUC
+Sin modelo (proporción de clases),2022-01 a 2022-06,0.6081859837517218,0.5
+Regla: menor distancia al reporte previo,2022-01 a 2022-06,0.8115352401160264,0.7337767641141146
+Regla: reportes previos a 250 m (30 min),2022-01 a 2022-06,0.7444301961827832,0.6821486467668213
+Sin modelo (proporción de clases),2022-07 a 2022-12,0.6402661888109128,0.5
+Regla: menor distancia al reporte previo,2022-07 a 2022-12,0.8311005468941234,0.731682137293968
+Regla: reportes previos a 250 m (30 min),2022-07 a 2022-12,0.7673675501346423,0.6815500436995374
+Sin modelo (proporción de clases),2023-01 a 2023-06,0.626352413431752,0.5
+Regla: menor distancia al reporte previo,2023-01 a 2023-06,0.8163527848744132,0.7199229050961763
+Regla: reportes previos a 250 m (30 min),2023-01 a 2023-06,0.748933583106265,0.670458449763041

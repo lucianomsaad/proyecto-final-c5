@@ -1,0 +1,5 @@
+modelo,config (notebook 03),PR-AUC valid,config (CV),PR-AUC,PR-AUC de
+LightGBM,"{'num_leaves': 31, 'min_child_samples': 200, 'learning_rate': 0.05, 'n_estimators': 561}",0.8751509660215266,"{'num_leaves': 63, 'min_child_samples': 200, 'learning_rate': 0.05}",0.8758016734051921,0.008158068686255595
+Random forest,{'max_depth': 14},0.8711845409383276,"{'max_depth': 14, 'max_features': 0.5}",0.8724689177377117,0.008003783843568342
+Árbol de decisión,{'max_depth': 14},0.8652981543183172,"{'max_depth': 16, 'min_samples_leaf': 1000}",0.8659106273283944,0.009143516909620961
+Regresión logística,{'C': 0.1},0.863386000148259,"{'C': 1.0, 'class_weight': None}",0.8637807655314064,0.008076568880276401

@@ -1,0 +1,2 @@
+modelo,ROC-AUC,PR-AUC,umbral,despachos_evitados,emergencias_retrasadas,pct_innecesarios_evitados,pct_reales_retrasadas,beneficio_neto_C
+Random forest (base completa),0.8058662161477983,0.8825474475172479,0.9090909090909091,25882,1132,0.2528452663560075,0.020201659676987598,14562.0

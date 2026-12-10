@@ -1,0 +1,9 @@
+modelo,config,PR-AUC valid,ROC-AUC valid,segundos
+Regresión logística,{'C': 0.1},0.863386000148259,0.7941815367286765,8.4
+Regresión logística,{'C': 1.0},0.8633741279758163,0.7941592939994999,7.8
+Árbol de decisión,{'max_depth': 6},0.8439440435176966,0.7852464640617243,4.0
+Árbol de decisión,{'max_depth': 10},0.8651055050502987,0.7971015105201082,6.0
+Árbol de decisión,{'max_depth': 14},0.8652981543183172,0.7948478838504452,6.8
+Random forest,{'max_depth': 14},0.8711845409383276,0.802311949801871,35.7
+Random forest,{'max_depth': 20},0.8707052055585391,0.8018100544928741,37.8
+LightGBM,"{'num_leaves': 31, 'min_child_samples': 200, 'learning_rate': 0.05, 'n_estimators': 561}",0.8751509660215266,0.8070805010518067,

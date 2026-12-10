@@ -1,0 +1,20 @@
+[project]
+name = "proyecto-c5"
+version = "0.1.0"
+description = "Priorización de reportes de incidentes viales del C5 (CDMX) con CRISP-DM"
+requires-python = ">=3.13"
+dependencies = [
+    "duckdb>=2.0.1",
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.7",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "nbconvert>=7.17.2",
+    "nbformat>=5.11.1",
+    "numpy>=2.5.5",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
+]

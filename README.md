@@ -7,14 +7,14 @@ una unidad nueva, porque es un duplicado de otro reporte o porque no se confirma
 
 **Resultado principal (test, jul-2023 a feb-2024, 158,398 reportes):** con LightGBM y un umbral de 0.91
 (retrasar una emergencia real cuesta 10 veces un despacho innecesario), el C5 podría verificar antes de despachar
-28,160 reportes que no requerían unidad (28% de los innecesarios, 95.6% de precisión entre los marcados), a cambio
-de retrasar 1,302 emergencias reales (2.3%). ROC-AUC 0.81, PR-AUC 0.88.
+27,854 reportes que no requerían unidad (27% de los innecesarios, 95.7% de precisión entre los marcados), a cambio
+de retrasar 1,238 emergencias reales (2.2%). ROC-AUC 0.81, PR-AUC 0.88.
 
 ## Datos
 
 [Incidentes viales reportados por C5](https://datos.cdmx.gob.mx/dataset/incidentes-viales-c5), Portal de Datos
 Abiertos de la CDMX, licencia CC-BY-4.0. Se usan `inViales_2019_2021.csv` e `inViales_2022_2024.csv`
-(último registro: 29-feb-2024). Los CSV no se incluyen en el repositorio por tamaño.
+(último registro: 29-feb-2024). El repositorio incluye copias comprimidas (`data/raw/*.csv.gz`), por si el portal no responde.
 
 ## Cómo reproducir
 

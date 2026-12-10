@@ -5,20 +5,20 @@
  "reportes_test": 158398,
  "meses_test": 8,
  "umbral": 0.9090909090909091,
- "despachos_evitados": 28160,
- "emergencias_retrasadas": 1302,
- "pct_innecesarios_evitados": 0.27509940115080644,
- "pct_reales_retrasadas": 0.023235477826358528,
- "beneficio_neto_C": 15140.0,
- "roc_auc": 0.8088102626765002,
- "pr_auc": 0.8846026058535099,
- "auc_dup_vs_afirm": 0.8791052461770481,
- "auc_nc_vs_afirm": 0.6763664488123864,
+ "despachos_evitados": 27854,
+ "emergencias_retrasadas": 1238,
+ "pct_innecesarios_evitados": 0.27211003976046033,
+ "pct_reales_retrasadas": 0.02209333452306594,
+ "beneficio_neto_C": 15474.0,
+ "roc_auc": 0.8090633279828926,
+ "pr_auc": 0.8849183072047239,
+ "auc_dup_vs_afirm": 0.879430692424818,
+ "auc_nc_vs_afirm": 0.6764831401209523,
  "composicion_marcados": {
-  "DUPLICADO": 0.9273980042088114,
-  "AFIRMATIVO": 0.04419251917724527,
-  "NO_CONFIRMADO": 0.028409476613943385
+  "DUPLICADO": 0.9307713460745222,
+  "AFIRMATIVO": 0.04255465420046748,
+  "NO_CONFIRMADO": 0.026673999725010313
  },
- "umbral_optimo_empirico": 0.8961371237458193,
- "beneficio_optimo_empirico": 15821.0
+ "umbral_optimo_empirico": 0.8937993311036789,
+ "beneficio_optimo_empirico": 16162.0
 }
